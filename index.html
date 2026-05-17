@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Astghik — Landing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#" class="logo" aria-label="Գլխավոր">
+      <span class="logo-mark">T</span>
+      <span class="logo-text">Astghik</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">Մասին</a>
+      <a href="#features">Առանձնություններ</a>
+      <a href="#contact">Կապ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="slide slide-hero" id="contact">
+      <div class="slide-inner">
+        <div class="slide-content">
+          <p class="eyebrow">Ներկայացում · Slide 01</p>
+          <h1 class="headline">
+            <span class="headline-line">Ունես էռռոռ</span>
+            <span class="headline-line headline-accent">Աբրահամյան</span>
+          </h1>
+          <p class="lead">
+            բան չես ուղարկել մեյլիս
+          </p>
+        </div>
+
+        <form class="card-form" action="#" method="post" novalidate>
+          <h2 class="form-title">Կապվեք մեզ հետ</h2>
+          <p class="form-subtitle">Լրացրեք 3 դաշտերը, և մենք կկապվենք ձեզ հետ։</p>
+
+          <div class="field">
+            <label for="name">Անուն</label>
+            <input type="text" id="name" name="name" placeholder="Օրինակ՝ Աստղիկ" required autocomplete="name" />
+          </div>
+
+          <div class="field">
+            <label for="email">Էլ. փոստ</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required autocomplete="email" />
+          </div>
+
+          <div class="field">
+            <label for="message">Հաղորդագրություն</label>
+            <input type="text" id="message" name="message" placeholder="Ինչի՞ մասին եք ցանկանում խոսել" required />
+          </div>
+
+          <button type="submit" class="btn-primary">Ուղարկել</button>
+        </form>
+      </div>
+      <div class="slide-number" aria-hidden="true">01</div>
+    </section>
+
+    <section class="slide slide-alt" id="about">
+      <div class="slide-inner slide-split">
+        <div class="slide-content">
+          <p class="eyebrow">Ներկայացում · Slide 02</p>
+          <h2 class="section-title">Մեկ էջ —<br />ամբողջ պատմություն</h2>
+          <p class="body-text">
+            T-page ոճը ներկայացման սլայդների տրամաբանությունն է վեբում. յուրաքանչյուր բլոկ՝ մեկ գաղափար,
+            մեկ վիզուալ ռիթմ, հստակ հիերարխիա։
+          </p>
+        </div>
+        <ul class="stat-grid">
+          <li class="stat-card">
+            <span class="stat-value">3</span>
+            <span class="stat-label">Դաշտեր ձևում</span>
+          </li>
+          <li class="stat-card">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Ադապտիվ դիզայն</span>
+          </li>
+          <li class="stat-card">
+            <span class="stat-value">∞</span>
+            <span class="stat-label">Տարածման հնարավորություն</span>
+          </li>
+        </ul>
+      </div>
+      <div class="slide-number" aria-hidden="true">02</div>
+    </section>
+
+    <section class="slide slide-dark" id="features">
+      <div class="slide-inner">
+        <p class="eyebrow eyebrow-light">Ներկայացում · Slide 03</p>
+        <h2 class="section-title section-title-light">Առանձնություններ</h2>
+        <div class="feature-row">
+          <article class="feature-card">
+            <span class="feature-index">01</span>
+            <h3>Մաքուր տիպոգրաֆիա</h3>
+            <p>Serif վերնագրեր և sans-serif տեքստ — ներկայացման պրոֆեսիոնալ տոն։</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">02</span>
+            <h3>Սլայդային կառուցվածք</h3>
+            <p>Բաժիններ՝ հերթականությամբ, ինչպես Keynote կամ PowerPoint ներկայացումում։</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">03</span>
+            <h3>Կենտրոնացված ձև</h3>
+            <p>Երեք դաշտ — առանց ավելորդության, միայն անհրաժեշտ տեղեկություն։</p>
+          </article>
+        </div>
+      </div>
+      <div class="slide-number slide-number-light" aria-hidden="true">03</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Astghik · Landing page</p>
+  </footer>
+</body>
+</html>
